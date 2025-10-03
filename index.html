@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>കേരളത്തിലെ കലകൾ</title>
+    <link rel="stylesheet" href="kala.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <h1 class="cursive-text">Abhareeshnath A creations</h1>
+            </div>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+            <p class="loading-text">കലാരൂപങ്ങൾ ലോഡ് ചെയ്യുന്നു...</p>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <header>
+        <nav class="main-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1 class="cursive-text">Abhareeshnath A creations</h1>
+                </div>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="കലാരൂപം തിരയുക..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">ഹോം</a></li>
+                    <li><a href="#kerala-arts" class="nav-link">കേരള കലകൾ</a></li>
+                    <li><a href="#global-arts" class="nav-link">ലോക കലകൾ</a></li>
+                    <li><a href="#about" class="nav-link">ഞങ്ങളെക്കുറിച്ച്</a></li>
+                    <li><a href="#contact" class="nav-link">ബന്ധപ്പെടുക</a></li>
+                    <li><button id="themeToggle" class="theme-toggle">🌙</button></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+        <div class="hero-section" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">ലോകത്തിലെ കലാരൂപങ്ങൾ</h1>
+                <p class="hero-subtitle">പരമ്പരാഗതത്തിന്റെയും ആധുനികതയുടെയും മനോഹരമായ സമ്മേളനം</p>
+                <a href="" class="cta-button">കലകൾ കണ്ടുപിടിക്കുക</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="kerala-arts" class="arts-section">
+            <h2 class="section-title">കേരളത്തിലെ കലാരൂപങ്ങൾ</h2>
+            <div class="kala-container">
+                <div class="kala-item">
+                    <img src="Kathakali.webp" alt="കഥകളി">
+                    <h2>കഥകളി</h2>
+                    <p>കേരളത്തിന്റെ തനതായ ഒരു ദൃശ്യകലാരൂപമാണ് കഥകളി. 'ആട്ടക്കഥ' എന്നറിയപ്പെടുന്ന ഒരു സാഹിത്യരൂപത്തെ ആസ്പദമാക്കിയാണ് കഥകളി രൂപം കൊണ്ടിട്ടുള്ളത്. സംഗീതം, സാഹിത്യം, അഭിനയം, നൃത്തം, ചിത്രകല, വേഷവിധാനം എന്നിവയുടെയെല്ലാം മനോഹരമായ സമ്മേളനമാണ് കഥകളി.</p>
+            <p class="prevalence">പ്രധാനമായും കേരളത്തിലെ മധ്യ-തെക്കൻ ജില്ലകളിൽ പ്രചാരത്തിലുണ്ട്.</p>
+        </div>
+        <div class="kala-item">
+            <img src="1Smitha_Rajan-Ananda_Sayana.jpg" alt="മോഹിനിയാട്ടം">
+            <h2>മോഹിനിയാട്ടം</h2>
+            <p>കേരളത്തിന്റെ തനതായ ലാസ്യനൃത്ത രൂപമാണ് മോഹിനിയാട്ടം. ഭരതനാട്യത്തിലെയും കഥകളിയിലെയും ചില അംശങ്ങൾ മോഹിനിയാട്ടത്തിൽ കാണാം. നൃത്തം ചെയ്യുന്ന സ്ത്രീക്ക് 'മോഹിനി' എന്ന് പേരുള്ളതുകൊണ്ടാണ് ഈ നൃത്തത്തിന് മോഹിനിയാട്ടം എന്ന് പേരുവന്നത്.</p>
+            <p class="prevalence">കേരളത്തിലുടനീളം, പ്രത്യേകിച്ച് ക്ഷേത്രങ്ങളിലും സംസ്കാരിക വേദികളിലും അവതരിപ്പിക്കപ്പെടുന്നു.</p>
+        </div>
+        <div class="kala-item">
+            <img src="theyyam.png" alt="തെയ്യം">
+            <h2>തെയ്യം</h2>
+            <p>ഉത്തരകേരളത്തിൽ പ്രചാരത്തിലുള്ള ഒരു അനുഷ്ഠാന കലാരൂപമാണ് തെയ്യം. ദേവതാസങ്കൽപ്പങ്ങളെയും വീരപുരുഷന്മാരെയും കെട്ടിയാടുന്ന ഈ കലാരൂപം വടക്കൻ കേരളത്തിലെ ജനങ്ങളുടെ ജീവിതവുമായി അഭേദ്യമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. തെയ്യത്തിന് വർണ്ണാഭമായ വേഷവിധാനങ്ങളും മുഖത്തെഴുത്തും പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">പ്രധാനമായും കണ്ണൂർ, കാസർഗോഡ് ജില്ലകളിഅണ് ക്ഷേത്രങ്ങളിലും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="ottam.jpg" alt="ഓട്ടൻതുള്ളൽ">
+            <h2>ഓട്ടൻതുള്ളൽ</h2>
+            <p>പതിനെട്ടാം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാർ ആവിഷ്കരിച്ച ജനകീയ കലാരൂപമാണ് ഓട്ടൻതുള്ളൽ. സാധാരണക്കാർക്കിലാകുന്ന ഭാഷയിൽ സാമൂഹിക വിമർശനം നടത്താൻ തുള്ളൽ കലാരൂപം ഉപയോഗിച്ചു. ലളിതമായ വേഷവിധാനവും നൃത്തവും സംഭാഷണവും ഇതിന്റെ പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">കേരളത്തിലെ ക്ഷേത്രോത്സവ്വളിലും സാംസ്കാരികപരിപാടികളിലും കാണാം.</p>
+        </div>
+        <div class="kala-item">
+            <img src="kalri.jpg" alt="കളരിപ്പയറ്റ്">
+            <h2>കളരിപ്പയറ്റ്</h2>
+            <p>കേരളത്തിന്റെ തനതായ ആയോധന കലയാണ് കളരിപ്പയറ്റ്. ശാരീരികവും മാനസികവുമായ അച്ചടക്കത്തിന് പ്രാധാന്യം നൽകുന്ന ഈ കലാരൂപം സ്വയം പ്രതിരോധത്തിനും ആരോഗ്യത്തിനും ഉത്തമമാണ്. വിവിധതരം ആയുധങ്ങളും ശാരീരികഅഭ്യാസങ്ങളും ഇതിൽ ഉൾപ്പെടുന്നു.</p>
+            <p class="prevalence">കേരളത്തിലുടനീളം കളരികളിലും പരിശീലന കേന്ദ്രങ്ങളിലും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="kudiyattam.webp" alt="കൂടിയാട്ടം">
+            <h2>കൂടിയാട്ടം</h2>
+            <p>യുനെസ്കോ അംഗീകരിച്ച പുരാതന സംസ്കൃത നാടക കലാരൂപമാണ് കൂടിയാട്ടം. ലോകത്തിലെ ഏറ്റവും പഴയ നാടക കലാരൂപങ്ങളിൽ ഒന്നാണിത്.</p>
+            <p class="prevalence">പ്രധാനമായും കേരളത്തിലെ ക്ഷേത്രങ്ങളിലും സംസ്കാരിക കേന്ദ്രങ്ങളിലും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="chk.jpg" alt="ചാക്യാർകൂത്ത്">
+            <h2>ചാക്യാർകൂത്ത്</h2>
+            <p>കേരളത്തിലെ ക്ഷേത്രങ്ങളിൽ ചാക്യാർ സമുദായം അവതരിപ്പിക്കുന്ന ഏകാംഗ പ്രകടനം.</p>
+            <p class="prevalence">കേരളത്തിലുടനീളം, പ്രത്യേകിച്ച് ക്ഷേത്രങ്ങളിലും സംസ്കാരിക വേദികളിലും അവതരിപ്പ്പെടുന്നു.</p>
+        </div>
+        <div class="kala-item">
+            <img src="pa.webp" alt="പടയണി">
+            <h2>പടയണി</h2>
+            <p>മധ്യകേരളത്തിൽ പ്രചാരത്തിലുള്ള ഒരു അനുഷ്ഠാന കലാരൂപമാണ് പടയണി. ഭദ്രകാളി ക്ഷേത്രങ്ങളുമായി ബന്ധപ്പെട്ടാണ് ഇത് അവതരിപ്പിക്കുന്നത്. വർണ്ണാഭമായ കോലങ്ങളും പാട്ടും നൃത്തവും ഇതിന്റെ പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">പ്രധാനമായും പത്തനംതിട്ട, കോട്ടയം, ആലപ്പുഴ ജില്ലകളിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="thumbi.webp" alt="തുമ്പി തുള്ളൽ">
+            <h2>തുമ്പി തുള്ളൽ</h2>
+            <p>ഓണം ആഘോഷങ്ങളുമായി ബന്ധപ്പെട്ട് സ്ത്രീകൾ അവതരിപ്പിക്കുന്ന ഒരു പരമ്പരാഗത നൃത്തമാണ് തുമ്പി തുള്ളൽ. തുമ്പിയെ സ്തുതിച്ചുകൊണ്ടുള്ള പാട്ടുകളാണ് ഇതിൽ പ്രധാനമായും ഉപയോഗിക്കുന്നത്.</p>
+            <p class="prevalence">ഓണം ആഘോഷങ്ങളുടെ ഭാഗമായി കേരളത്തിലുടനീളം.</p>
+        </div>
+        <div class="kala-item">
+            <img src="margamkali.webp" alt="മാർഗ്ഗംകളി">
+            <h2>മാർഗ്ഗംകളി</h2>
+            <p>കേരളത്തിലെ സുറിയാനി ക്രിസ്ത്യാനികളുടെ ഇടയിൽ പ്രചാരത്തിലുള്ള ഒരു പരമ്പരാഗത നൃത്ത രൂപമാണ് മാർഗ്ഗംകളി. യേശുക്രിസ്തുവിന്റെ പന്ത്രണ്ട് ശിഷ്യന്മാരെ അനുസ്മരിപ്പിക്കുന്ന് രീതിയിൽ പന്ത്രണ്ട് പേർ ചേർന്നാണ് ഇത് അവതരിപ്പിക്കുന്നത്.</p>
+            <p class="prevalence">പ്രധാനമായും കോട്ടയം, എറണാകുളം ജില്ലകളിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="oppana.avif" alt="ഒപ്പന">
+            <h2>ഒപ്പന</h2>
+            <p>കേരളത്തിലെ മാപ്പിളമാരുടെ ഇടയിൽ പ്രചാരത്തിലുള്ള ഒരു നൃത്ത രൂപമാണ് ഒപ്പന. വിവാഹ ചടങ്ങുകളുമായി ബന്ധപ്പെട്ടാണ് ഇത് പ്രധാനമായും അവതരിപ്പിക്കുന്നത്. വധുവിനെ ചുറ്റി നിന്ന് പാട്ടും നൃത്തവും ചെയ്യുന്നതാണ് ഇതിന്റെ രീതി.</p>
+            <p class="prevalence">പ്രധാനമായും മലബാർ മേഖലയിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="chavittu nadakam.jpg" alt="ചവിട്ടുനാടകം">
+            <h2>ചവിട്ടുനാടകം</h2>
+            <p>പോർച്ചുഗീസുകാരുടെ സ്വാധീനത്തിൽ കേരളത്തിൽ രൂപംകൊണ്ട ഒരു കലാരൂപമാണ് ചവിട്ടുനാടകം. യൂറോപ്യൻ നാടക ശൈലിയും കേരളീയ തനിമയും ഇതിൽ ഒത്തുചേരുന്നു. വലിയ ചുവടുകളും സംഗീതവും ഇതിന്റെ പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">പ്രധാനമായും തീരദേശ മേഖലകളിൽ, പ്രത്യേകിച്ച് എറണാകുളം, ആലപ്പുഴ ജില്ലകളിൽ.</p>
+        </div>
+        </div>
+        </section>
+        
+        <section id="global-arts" class="arts-section">
+            <h2 class="section-title">ലോകത്തിലെ കലാരൂപങ്ങൾ</h2>
+            <div class="kala-container">
+        <div class="kala-item">
+            <img src="bale.webp" alt="ബാലെ">
+            <h2>ബാലെ</h2>
+            <p>യൂറോപ്പിൽ ഉത്ഭവിച്ച ഒരു ക്ലാസിക്കൽ നൃത്ത രൂപമാണ് ബാലെ. കൃത്യമായ ചലനങ്ങളും മനോഹരമായ വേഷവിധാനങ്ങളും ഇതിന്റെ പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">ലോകമെമ്പാടും പ്രചാരത്തിലുണ്ട്.</p>
+        </div>
+        <div class="kala-item">
+            <img src="oppara.jpg" alt="ഓപ്പറ">
+            <h2>ഓപ്പറ</h2>
+            <p>സംഗീതം, നാടകം, നൃത്തം, വേഷവിധാനം എന്നിവയുടെയെല്ലാം മനോഹരമായ സമ്മേളനമാണ് ഓപ്പറ. യൂറോപ്പിൽ ഉത്ഭവിച്ച ഈ കലാരൂപം ലോകമെമ്പാടും പ്രചാരത്തിലുണ്ട്.</p>
+            <p class="prevalence">ലോകമെമ്പാടും, പ്രത്യേകിച്ച് യൂറോപ്പിലും അമേരിക്കയിലും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="samba.jpg" alt="സാംബ">
+            <h2>സാംബ</h2>
+            <p>ബ്രസീലിൽ നിന്നുള്ള ഒരു ഊർജ്ജസ്വലമായ നൃത്തവും സംഗീതവുമാണ് സാംബ. കാർണിവൽ ആഘോഷങ്ങളുടെ പ്രധാന ആകർഷണമാണിത്.</p>
+            <p class="prevalence">പ്രധാനമായും ബ്രസീലിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="thai chi.webp" alt="തായ് ക്വി">
+            <h2>തായ് ക്വി</h2>
+            <p>ചൈനീസ് ആയോധന കലയും ആരോഗ്യ വ്യായാമവുമാണ് തായ് ക്വി. സാവധാനത്തിലുള്ളതും ഒഴുക്കോടെയുള്ളതുമായ ചലനങ്ങളാണ് ഇതിന്റെ പ്രത്യേകത.</p>
+            <p class="prevalence">ചൈനയിലും ലോകമെമ്പാടും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="flamenco.jpg" alt="ഫ്ലമെൻകോ">
+            <h2>ഫ്ലമെൻകോ</h2>
+            <p>സ്പെയിനിൽ നിന്നുള്ള ഒരു നൃത്തവും സംഗീതവുമാണ് ഫ്ലമെൻകോ. തീവ്രമായ വികാരങ്ങളും താളാത്മകമായ ചലനങ്ങളും ഇതിന്റെ പ്രത്യേകതയാണ്.</p>
+            <p class="prevalence">പ്രധാനമായും സ്പെയിനിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="kabuki.jpg" alt="കബുക്കി">
+            <h2>കബുക്കി</h2>
+            <p>ജപ്പാനിൽ നിന്നുള്ള ഒരു പരമ്പരാഗത നാടക രൂപമാണ് കബുക്കി. വർണ്ണാഭമായ വേഷവിധാനങ്ങളും അതിശയോക്തി കലർന്ന അഭിനയവും ഇതിന്റെ പ്രത്യേകതകളാണ്.</p>
+            <p class="prevalence">പ്രധാനമായും ജപ്പാനിൽ.</p>
+        </div>
+        <div class="kala-item">
+            <img src="bolu.jpg" alt="ബോലിവുഡ് ഡാൻസ്">
+            <h2>ബോലിവുഡ് ഡാൻസ്</h2>
+            <p>ഇന്ത്യൻ സിനിമകളിൽ കാണുന്ന നൃത്ത ശൈലിയാണ് ബോലിവുഡ് ഡാൻസ്. വിവിധ ഇന്ത്യൻ നൃത്ത രൂപങ്ങളുടെയും പാശ്ചാത്യ നൃത്ത ശൈലികളുടെയും ഒരു മിശ്രിതമാണിത്.</p>
+            <p class="prevalence">ഇന്ത്യയിലും ലോകമെമ്പാടും.</p>
+        </div>
+        <div class="kala-item">
+            <img src="african.webp" alt="ആഫ്രിക്കൻ ഡ്രംമിംഗ്">
+            <h2>ആഫ്രിക്കൻ ഡ്രംമിംഗ്</h2>
+            <p>ആഫ്രിക്കൻ സംസ്കാരത്തിന്റെ ഒരു പ്രധാന ഭാഗമാണ് ഡ്രംമിംഗ്. താളാത്മകമായ ഡ്രം ശബ്ദങ്ങളും നൃത്തവും ഇതിൽ ഉൾപ്പെടുന്നു.</p>
+            <p class="prevalence">ആഫ്രിക്കൻ രാജ്യങ്ങളിലും ലോകമെമ്പാടും.</p>
+        </div>
+            </div>
+        </section>
+    </main>
+    
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>ഞങ്ങളെക്കുറിച്ച്</h2>
+            <p>ലോകമെമ്പാടുമുള്ള കലാരൂപങ്ങളെ പരിചയപ്പെടുത്തുക എന്നതാണ് ഞങ്ങളുടെ ലക്ഷ്യം. ഓരോ കലാരൂപത്തിന്റെയും ചരിത്രവും പ്രാധാന്യവും ഈ വെബ്സൈറ്റിലൂടെ നിങ്ങൾക്ക് മനസ്സിലാക്കാം.</p>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>ബന്ധപ്പെടുക</h2>
+            <p>കൂടുതൽ വിവരങ്ങൾക്കോ നിർദ്ദേശങ്ങൾക്കോ ഞങ്ങളെ ബന്ധപ്പെടുക: info@worldartforms.com</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2023 ലോകത്തിലെ കലകൾ. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.</p>
+    </footer>
+
+    <button onclick="topFunction()" id="scrollToTopBtn" title="Go to top">മുകളിലേക്ക്</button>
+
+    <!-- Audio Controls -->
+    <div class="audio-controls">
+        <button id="playMusic" class="audio-btn">🎵</button>
+        <button id="muteMusic" class="audio-btn">🔊</button>
+    </div>
+    
+    <!-- Playlist Toggle Button -->
+    <button id="playlistToggle" class="playlist-toggle">🎶</button>
+    
+    <!-- Sound Settings Panel -->
+    <div class="sound-settings" id="soundSettings">
+        <h3>🔊 ശബ്ദ ക്രമീകരണങ്ങൾ</h3>
+        <div class="sound-controls">
+            <label class="sound-option">
+                <input type="checkbox" id="clickSoundsEnabled" checked>
+                <span class="checkmark"></span>
+                <span class="sound-label">ക്ലിക്ക് ശബ്ദങ്ങൾ</span>
+            </label>
+            <label class="sound-option">
+                <input type="checkbox" id="backgroundMusicEnabled" checked>
+                <span class="checkmark"></span>
+                <span class="sound-label">പശ്ചാത്തല സംഗീതം</span>
+            </label>
+            <div class="volume-control">
+                <label for="masterVolume">ശബ്ദ നില: <span id="volumeValue">30</span>%</label>
+                <input type="range" id="masterVolume" min="0" max="100" value="30">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Sound Settings Toggle -->
+    <button id="soundSettingsToggle" class="sound-settings-toggle">⚙️</button>
+
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://archive.org/download/KiliyeKiliyeManiManiMela/Kiliye%20Kiliye%20-%20Mani%20Mani%20Mela.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Playlist -->
+    <div class="music-playlist" id="musicPlaylist">
+        <h3>🎵 ട്രെൻഡിംഗ് സോംഗ്സ്</h3>
+        <div class="playlist-items">
+            <button class="playlist-item active" data-src="https://archive.org/download/KiliyeKiliyeManiManiMela/Kiliye%20Kiliye%20-%20Mani%20Mani%20Mela.mp3">
+                <span class="music-icon">🎵</span>
+                <span class="music-title">കിലിയെ കിലിയെ - മണി മണി മെല</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/ArunalamHrudayam/Arunalam%20-%20Hrudayam.mp3">
+                <span class="music-icon">💖</span>
+                <span class="music-title">അരുണാലം - ഹൃദയം</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/EnteKamukiRomantic/Ente%20Kamuki%20-%20Romantic.mp3">
+                <span class="music-icon">🌹</span>
+                <span class="music-title">എന്റെ കാമുകി - റോമാന്റിക്</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/MalayalamHitModern/Malayalam%20Hit%20-%20Modern.mp3">
+                <span class="music-icon">🎤</span>
+                <span class="music-title">മലയാളം ഹിറ്റ് - ആധുനികം</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/ChitragaanamClassic/Chitragaanam%20-%20Classic.mp3">
+                <span class="music-icon">🎼</span>
+                <span class="music-title">ചിത്രഗാനം - ക്ലാസിക്</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/FolkSongTraditional/Folk%20Song%20-%20Traditional.mp3">
+                <span class="music-icon">🎶</span>
+                <span class="music-title">ഫോക്ക് സോംഗ് - പരമ്പരാഗതം</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/BollywoodHitHindi/Bollywood%20Hit%20-%20Hindi.mp3">
+                <span class="music-icon">🎬</span>
+                <span class="music-title">ബോളിവുഡ് ഹിറ്റ് - ഹിന്ദി</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/TamilCinemaChennai/Tamil%20Cinema%20-%20Chennai.mp3">
+                <span class="music-icon">🎭</span>
+                <span class="music-title">തമിഴ് സിനിമ - ചെന്നൈ</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/TeluguHitHyderabad/Telugu%20Hit%20-%20Hyderabad.mp3">
+                <span class="music-icon">🎪</span>
+                <span class="music-title">തെലുഗു ഹിറ്റ് - ഹൈദരാബാദ്</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/KannadaSongBangalore/Kannada%20Song%20-%20Bangalore.mp3">
+                <span class="music-icon">🎨</span>
+                <span class="music-title">കന്നഡ സോംഗ് - ബാംഗ്ലൂർ</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/HollywoodScoreUS/Hollywood%20Score%20-%20US.mp3">
+                <span class="music-icon">🎬</span>
+                <span class="music-title">ഹോളിവുഡ് സ്കോർ - യുഎസ്</span>
+            </button>
+            <button class="playlist-item" data-src="https://archive.org/download/KoreanPopKPop/Korean%20Pop%20-%20K-Pop.mp3">
+                <span class="music-icon">🌟</span>
+                <span class="music-title">കോറിയൻ പോപ്പ് - കെ-പോപ്പ്</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="kala.js"></script>
+</body>
+</html>
